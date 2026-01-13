@@ -1,4 +1,4 @@
-from collections import deque
+from collections import deque  #I think I had to import... I was confused on which way to do the project
 
 
 queue = deque()
@@ -17,9 +17,9 @@ def add(cmd):
 
 def execute():
     if queue:
-        cmd = queue.popleft()  # Queue behavior
-        stack.append(cmd)      # Stack behavior
-        last5.append(cmd)      # Deque stores last 5
+        cmd = queue.popleft()
+        stack.append(cmd)
+        last5.append(cmd)
         print(f"Executed: {cmd}")
     else:
         print("No commands to execute.")
@@ -30,13 +30,13 @@ def undo():
         cmd = stack.pop()      # Stack undo
         print(f"Undone: {cmd}")
     else:
-        print("Nothing to undo.")
+        print("Nothing to undo")
 
 
 def show_last5():
     print("Last 5 executed commands:", list(last5))
 
-print("Simple Terminal Simulator")
+print("Vincent's Terminal Simulator")
 print("Commands: ADD <cmd>, EXECUTE, UNDO, LAST5, EXIT")
 
 while True:
